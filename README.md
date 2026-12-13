@@ -2,7 +2,8 @@
 # banrepstats
 
 <!-- badges: start -->
-[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
+[![CRAN status](https://www.r-pkg.org/badges/version/banrepstats)](https://CRAN.R-project.org/package=banrepstats)
 <!-- badges: end -->
 
 `banrepstats` downloads economic time series from Banco de la
@@ -14,7 +15,13 @@ or plot.
 
 ## Installation
 
-`banrepstats` is not on CRAN yet. Install it from GitHub with:
+Install `banrepstats` from CRAN:
+
+``` r
+install.packages("banrepstats")
+```
+
+Install from developer repository with:
 
 ``` r
 # install.packages("remotes")
@@ -149,7 +156,7 @@ The API always returns an indicator’s full history. Use `start` and
 ``` r
 recientes <- banrep_data("inflacion_y_meta", start = "2020-01-01")
 range(recientes$date)
-#> [1] "2020-01-31" "2026-09-30"
+#> [1] "2020-01-31" "2026-11-30"
 ```
 
 ## Plotting a series

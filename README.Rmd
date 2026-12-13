@@ -17,7 +17,8 @@ knitr::opts_chunk$set(
 
 ```{=html}
 <!-- badges: start -->
-[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
+[![CRAN status](https://www.r-pkg.org/badges/version/banrepstats)](https://CRAN.R-project.org/package=banrepstats)
 <!-- badges: end -->
 ```
 
@@ -28,7 +29,13 @@ and returns them as tidy `data.table` objects, ready to explore or plot.
 
 ## Installation
 
-`banrepstats` is not on CRAN yet. Install it from GitHub with:
+Install `banrepstats` from CRAN:
+
+```r
+install.packages("banrepstats")
+```
+
+Install from developer repository with:
 
 ```r
 # install.packages("remotes")
